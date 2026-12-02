@@ -1,5 +1,5 @@
 payload:
-  - DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - DOMAIN,ai.google.dev
   - DOMAIN,aicode.googleapis.com
   - DOMAIN,aida.googleapis.com
@@ -52,6 +52,7 @@ payload:
   - DOMAIN-SUFFIX,notebooklm.google.com
   - DOMAIN-SUFFIX,oaistatic.com
   - DOMAIN-SUFFIX,openart.ai
+  - DOMAIN-SUFFIX,opencode.ai
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
